@@ -1,0 +1,22 @@
+SIGNALSENSE — SIH26020
+
+FASTEST WAY TO DEMO
+1. Extract this ZIP.
+2. Open the project-20 folder.
+3. Double-click index.html in Chrome or Edge.
+4. Click “Load demo network” if needed.
+5. Keep k = 3 and choose K-Means.
+6. Click “Run congestion analysis”.
+7. Switch to K-Medoids and run again to compare.
+8. Scroll through the charts, network, review priorities and intersection table.
+9. Click “Export CSV” to save the assignments.
+
+IMPORTANT ACADEMIC NOTE
+The built-in sample and test CSV are synthetic demonstration data, not official/live traffic observations. Do not claim real-world accuracy or actual signal-timing optimisation. The dashboard supports prioritisation for engineering review only. Read PRESENTATION_GUIDE.md before presenting.
+
+CUSTOM CSV
+Required columns: intersection, volume, and at least one of peak_hour, avg_delay_sec, queue_length, road_capacity.
+Optional: incident_rate (held out from clustering).
+
+PYTHON PIPELINE
+See README.md and python/README.md for installation and reproducible analysis instructions.

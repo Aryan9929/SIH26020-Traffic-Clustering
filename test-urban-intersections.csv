@@ -1,0 +1,25 @@
+intersection,volume,peak_hour,avg_delay_sec,queue_length,road_capacity,incident_rate
+Silk Board Junction,1960,9.3,124,412,1800,0.86
+KR Puram Tin Factory,1885,9.2,118,389,1750,0.81
+Marathahalli Bridge,1810,9.1,109,355,1720,0.77
+Hebbal Flyover,1740,9.0,97,331,1680,0.73
+Majestic Terminal,1695,8.9,94,315,1650,0.69
+Hosur Road and 7th,1630,8.8,88,284,1620,0.65
+Whitefield Main Road,1545,8.7,76,248,1600,0.59
+MG Road and Brigade,1480,8.6,72,231,1580,0.55
+Outer Ring Road and Bellandur,1435,8.5,68,219,1550,0.52
+Koramangala 80ft Road,1360,8.3,59,192,1500,0.46
+Bannerghatta Checkpost,1295,8.2,54,177,1480,0.42
+Indiranagar 100ft Road,1225,8.1,48,158,1450,0.38
+Yeshwanthpur Circle,1165,7.9,41,136,1400,0.33
+Kalyan Nagar Ring Road,1110,7.8,38,127,1380,0.30
+Vijayanagar Metro,1040,7.7,34,112,1350,0.27
+Malleshwaram 8th Cross,985,7.6,31,101,1320,0.25
+Jayanagar 4th Block,930,7.5,28,91,1300,0.22
+Basavanagudi Circle,875,7.4,25,82,1280,0.20
+Sadashivanagar Main Road,820,7.2,21,68,1250,0.17
+HSR Layout Sector 1,785,7.1,19,61,1230,0.15
+Frazer Town Mosque Road,745,7.0,17,54,1200,0.13
+RT Nagar Main Road,710,6.9,15,48,1180,0.12
+Ulsoor Lake Junction,665,6.8,13,41,1150,0.10
+Cubbon Park Gate,610,6.7,11,35,1120,0.08
